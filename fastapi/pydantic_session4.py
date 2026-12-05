@@ -243,3 +243,6 @@ val = '{"age":10, "class":12}'
 c = Config(settings=val)
 print(c)
 
+
+
+
