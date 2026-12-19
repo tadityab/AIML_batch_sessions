@@ -27,7 +27,7 @@ print("-" * 50)
 
 from typing import TypeVar
 
-T = TypeVar("T")
+T = TypeVar("T", bound=BaseModel)
 
 class SimpleStudent(BaseModel):
     name: str 
@@ -76,11 +76,11 @@ print("-" *  50 )
 
 class BatchResult(BaseModel, Generic[T]):
     total: int
-    items: list[T]
+    items: list[T] 
 
 class Predict(BaseModel):
     label: str 
-    score: float 
+    score: float
 
 batch = BatchResult[Predict](
     total=2, 
