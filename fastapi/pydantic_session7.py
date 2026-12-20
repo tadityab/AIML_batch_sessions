@@ -136,3 +136,5 @@ print(s)
 print("-" * 50)
 s1 = SafeStudent(age='unknown')
 print(s1)
+
+print("-" * 50)
