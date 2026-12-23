@@ -153,3 +153,12 @@ class User(BaseModel):
 
 print(User(username=" Ram  ", city=" Mumbai  "))
 
+###
+"""
+use_enum_value=True 
+validate_default=True 
+coerce_numbers_to_str=True
+from_attributes=True 
+arbitrary_types_Allowed=True
+
+"""
